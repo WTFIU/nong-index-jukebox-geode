@@ -1,0 +1,19 @@
+{
+  "mods": [
+    {
+      "id": "fleym.nongd",
+      "name": "Jukebox",
+      "developer": "Fleym",
+      "description": "Song manager for Geometry Dash (NONG manager)",
+      "version": "v3.4.0",
+      "geode": ">=4.6.2",
+      "download": "https://api.geode-sdk.org/mods/fleym.nongd/3.4.0/download.geode"
+    }
+  ],
+  "indexes": [
+    {
+      "name": "Song File Hub",
+      "url": "https://raw.githubusercontent.com/FlafyDev/auto-nong-indexes/v2/sfh-index.min.json"
+    }
+  ]
+}
